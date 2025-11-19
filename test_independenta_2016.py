@@ -108,23 +108,23 @@ def test_2016(X, Y):
     else:
         print("The Chi-square 2016 complex independence test fails")
     
-    # Afișare grafică a zonelor spațiale
-    plt.figure()
-    plt.scatter(U, V, s=8, marker='o', zorder=3)
-    plt.title('Împărțirea spațiului în clase')
-    plt.xlabel('U')
-    plt.ylabel('V')
-    plt.axis('equal')
-    plt.grid(True, linestyle=':', linewidth=0.5, alpha=0.5, zorder=1)
-    # Desenare cercuri concentrice
-    radii = Rk[:-1] # toate razele în afară de ultima (care e 5)
-    angles = np.linspace(0, 2 * np.pi, 300)# un cerc complet
-    for r in radii:
-        plt.plot(r * np.cos(angles), r * np.sin(angles), 'r--', linewidth=1, zorder=3)
+    # # Afișare grafică a zonelor spațiale
+    # plt.figure()
+    # plt.scatter(U, V, s=8, marker='o', zorder=3)
+    # plt.title('Împărțirea spațiului în clase')
+    # plt.xlabel('U')
+    # plt.ylabel('V')
+    # plt.axis('equal')
+    # plt.grid(True, linestyle=':', linewidth=0.5, alpha=0.5, zorder=1)
+    # # Desenare cercuri concentrice
+    # radii = Rk[:-1] # toate razele în afară de ultima (care e 5)
+    # angles = np.linspace(0, 2 * np.pi, 300)# un cerc complet
+    # for r in radii:
+    #     plt.plot(r * np.cos(angles), r * np.sin(angles), 'r--', linewidth=1, zorder=3)
 
-    # Desenare sectoare radiale
-    for ang in theta_sectors:
-        plt.plot([0, 5 * np.cos(ang)], [0, 5 * np.sin(ang)], 'k--', linewidth=1, zorder=3)
+    # # Desenare sectoare radiale
+    # for ang in theta_sectors:
+    #     plt.plot([0, 5 * np.cos(ang)], [0, 5 * np.sin(ang)], 'k--', linewidth=1, zorder=3)
 
 
     return U, V, rezultat_test_2006, t, t_alpha_2, rezultat_test_2016, z, z_alpha
